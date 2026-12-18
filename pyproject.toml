@@ -1,0 +1,19 @@
+[project]
+name = "know-your-colleagues"
+version = "0.1.0"
+description = "Turn the LinkedIn people page of your new employer into a photo-to-name Anki deck."
+readme = "README.md"
+authors = [
+    { name = "Michael Firlus", email = "michael@diewebsitemacherei.de" }
+]
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+know-your-colleagues = "know_your_colleagues.cli:main"
+kyc = "know_your_colleagues.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
